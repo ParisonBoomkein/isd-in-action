@@ -34,17 +34,6 @@ public class OrderRepositoryTests {
     order.setCcCVV("123");
     Taco taco1 = new Taco();
     taco1.setName("Taco One");
-<<<<<<< HEAD
-    taco1.addIngredient(new Ingredient("FLTO", "Flour Tortilla", Type.WRAP, new BigDecimal("1.50")));
-    taco1.addIngredient(new Ingredient("GRBF", "Ground Beef", Type.PROTEIN, new BigDecimal("2.50")));
-    taco1.addIngredient(new Ingredient("CHED", "Shredded Cheddar", Type.CHEESE, new BigDecimal("1.00")));
-    order.addTaco(taco1);
-    Taco taco2 = new Taco();
-    taco2.setName("Taco Two");
-    taco2.addIngredient(new Ingredient("COTO", "Corn Tortilla", Type.WRAP, new BigDecimal("1.50")));
-    taco2.addIngredient(new Ingredient("CARN", "Carnitas", Type.PROTEIN, new BigDecimal("2.75")));
-    taco2.addIngredient(new Ingredient("JACK", "Monterrey Jack", Type.CHEESE, new BigDecimal("1.00")));
-=======
     taco1.addIngredient(new Ingredient("FLTO", "Flour Tortilla", Type.WRAP, BigDecimal.valueOf(0.50)));
     taco1.addIngredient(new Ingredient("GRBF", "Ground Beef", Type.PROTEIN, BigDecimal.valueOf(1.50)));
     taco1.addIngredient(new Ingredient("CHED", "Shredded Cheddar", Type.CHEESE, BigDecimal.valueOf(0.75)));
@@ -54,7 +43,6 @@ public class OrderRepositoryTests {
     taco2.addIngredient(new Ingredient("COTO", "Corn Tortilla", Type.WRAP, BigDecimal.valueOf(0.50)));
     taco2.addIngredient(new Ingredient("CARN", "Carnitas", Type.PROTEIN, BigDecimal.valueOf(1.50)));
     taco2.addIngredient(new Ingredient("JACK", "Monterrey Jack", Type.CHEESE, BigDecimal.valueOf(0.75)));
->>>>>>> a3a44c001c9401a2dcd2b041b1e0944a7139bdf9
     order.addTaco(taco2);
     
     TacoOrder savedOrder = orderRepo.save(order);

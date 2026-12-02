@@ -32,18 +32,9 @@ public class Taco {
   @Size(min=1, message="You must choose at least 1 ingredient")
   @ManyToMany()
   private List<Ingredient> ingredients = new ArrayList<>();
-  
+
   public void addIngredient(Ingredient ingredient) {
     this.ingredients.add(ingredient);
-  }
-  public BigDecimal getPrice() {
-    BigDecimal total = BigDecimal.ZERO;
-    if (ingredients != null) {
-      for (Ingredient ingredient : ingredients) {
-        total = total.add(ingredient.getPrice());
-      }
-    }
-    return total;
   }
 
   public BigDecimal getPrice() {

@@ -35,10 +35,6 @@ public class TacoCloudApplication {
         repo.save(new Ingredient("SRCR", "Sour Cream", Type.SAUCE, new BigDecimal("0.75")));
         repo.save(new Ingredient("COLA", "Cola", Type.DRINK, new BigDecimal("1.25")));
         repo.save(new Ingredient("WATR", "Mineral Water", Type.DRINK, new BigDecimal("1.00")));
-<<<<<<< HEAD
-              
-=======
->>>>>>> a3a44c001c9401a2dcd2b041b1e0944a7139bdf9
       }
     };
   }

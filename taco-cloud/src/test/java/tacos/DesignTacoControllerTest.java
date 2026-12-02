@@ -7,15 +7,11 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.view;
 
-<<<<<<< HEAD
-import java.math.BigDecimal;
-=======
 import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.csrf;
 import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.user;
 import org.springframework.context.annotation.Import;
 import org.springframework.security.test.context.support.WithMockUser;
 
->>>>>>> a3a44c001c9401a2dcd2b041b1e0944a7139bdf9
 import java.util.Arrays;
 import java.util.List;
 import java.util.Optional;
@@ -60,19 +56,6 @@ public class DesignTacoControllerTest {
   @BeforeEach
   public void setup() {
     ingredients = Arrays.asList(
-<<<<<<< HEAD
-      new Ingredient("FLTO", "Flour Tortilla", Type.WRAP, new BigDecimal("1.50")),
-      new Ingredient("COTO", "Corn Tortilla", Type.WRAP, new BigDecimal("1.50")),
-      new Ingredient("GRBF", "Ground Beef", Type.PROTEIN, new BigDecimal("2.50")),
-      new Ingredient("CARN", "Carnitas", Type.PROTEIN, new BigDecimal("2.75")),
-      new Ingredient("TMTO", "Diced Tomatoes", Type.VEGGIES, new BigDecimal("0.75")),
-      new Ingredient("LETC", "Lettuce", Type.VEGGIES, new BigDecimal("0.50")),
-      new Ingredient("CHED", "Cheddar", Type.CHEESE, new BigDecimal("1.00")),
-      new Ingredient("JACK", "Monterrey Jack", Type.CHEESE, new BigDecimal("1.00")),
-      new Ingredient("SLSA", "Salsa", Type.SAUCE, new BigDecimal("0.50")),
-      new Ingredient("SRCR", "Sour Cream", Type.SAUCE, new BigDecimal("0.75"))
-      );
-=======
       new Ingredient("FLTO", "Flour Tortilla", Type.WRAP, BigDecimal.valueOf(0.50)),
       new Ingredient("COTO", "Corn Tortilla", Type.WRAP, BigDecimal.valueOf(0.50)),
       new Ingredient("GRBF", "Ground Beef", Type.PROTEIN, BigDecimal.valueOf(1.50)),
@@ -84,36 +67,22 @@ public class DesignTacoControllerTest {
       new Ingredient("SLSA", "Salsa", Type.SAUCE, BigDecimal.valueOf(0.25)),
       new Ingredient("SRCR", "Sour Cream", Type.SAUCE, BigDecimal.valueOf(0.25))
     );
->>>>>>> a3a44c001c9401a2dcd2b041b1e0944a7139bdf9
 
     when(ingredientRepository.findAll())
         .thenReturn(ingredients);
 
-<<<<<<< HEAD
-    when(ingredientRepository.findById("FLTO")).thenReturn(Optional.of(new Ingredient("FLTO", "Flour Tortilla", Type.WRAP, new BigDecimal("1.50"))));
-    when(ingredientRepository.findById("GRBF")).thenReturn(Optional.of(new Ingredient("GRBF", "Ground Beef", Type.PROTEIN, new BigDecimal("2.50"))));
-    when(ingredientRepository.findById("CHED")).thenReturn(Optional.of(new Ingredient("CHED", "Cheddar", Type.CHEESE, new BigDecimal("1.00"))));
-      
-=======
     when(ingredientRepository.findById("FLTO")).thenReturn(Optional.of(new Ingredient("FLTO", "Flour Tortilla", Type.WRAP, BigDecimal.valueOf(0.50))));
     when(ingredientRepository.findById("GRBF")).thenReturn(Optional.of(new Ingredient("GRBF", "Ground Beef", Type.PROTEIN, BigDecimal.valueOf(1.50))));
     when(ingredientRepository.findById("CHED")).thenReturn(Optional.of(new Ingredient("CHED", "Cheddar", Type.CHEESE, BigDecimal.valueOf(0.75))));
     
->>>>>>> a3a44c001c9401a2dcd2b041b1e0944a7139bdf9
     design = new Taco();
     design.setName("Test Taco");
 
     design.setIngredients(
         Arrays.asList(
-<<<<<<< HEAD
-            new Ingredient("FLTO", "Flour Tortilla", Type.WRAP, new BigDecimal("1.50")),
-            new Ingredient("GRBF", "Ground Beef", Type.PROTEIN, new BigDecimal("2.50")),
-            new Ingredient("CHED", "Cheddar", Type.CHEESE, new BigDecimal("1.00"))
-=======
             new Ingredient("FLTO", "Flour Tortilla", Type.WRAP, BigDecimal.valueOf(0.50)),
             new Ingredient("GRBF", "Ground Beef", Type.PROTEIN, BigDecimal.valueOf(1.50)),
             new Ingredient("CHED", "Cheddar", Type.CHEESE, BigDecimal.valueOf(0.75))
->>>>>>> a3a44c001c9401a2dcd2b041b1e0944a7139bdf9
           )
         );
   }
