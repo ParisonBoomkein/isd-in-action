@@ -63,6 +63,10 @@ public class TacoOrder implements Serializable {
   public void addTaco(Taco taco) {
     this.tacos.add(taco);
   }
+<<<<<<< HEAD
+=======
+
+>>>>>>> a3a44c001c9401a2dcd2b041b1e0944a7139bdf9
   public BigDecimal getTotalPrice() {
     BigDecimal total = BigDecimal.ZERO;
     for (Taco taco : tacos) {
@@ -70,10 +74,19 @@ public class TacoOrder implements Serializable {
     }
     return total;
   }
+<<<<<<< HEAD
   public void removeTaco(int index) {
     if (index >= 0 && index < this.tacos.size()) {
       this.tacos.remove(index);
     }
   }
+=======
+
+  public void removeTaco(int index) {
+  if (index >= 0 && index < this.tacos.size()) {
+    this.tacos.remove(index);
+  }
+}
+>>>>>>> a3a44c001c9401a2dcd2b041b1e0944a7139bdf9
 }
 
