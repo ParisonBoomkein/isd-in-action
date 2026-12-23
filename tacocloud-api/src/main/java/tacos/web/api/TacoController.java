@@ -13,12 +13,13 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.DeleteMapping;
 
 import tacos.Taco;
 import tacos.data.TacoRepository;
 
 @RestController
-@RequestMapping(path="/api/tacos",                      // <1>
+@RequestMapping(path={"/api/mytaco","/api/tacos"},                      // <1>
                 produces="application/json")
 @CrossOrigin(origins="http://tacocloud:8080")        // <2>
 public class TacoController {
@@ -56,5 +57,11 @@ public class TacoController {
     return new ResponseEntity<>(null, HttpStatus.NOT_FOUND);
   }
   */
+
+  @DeleteMapping("/{id}")
+  @ResponseStatus(HttpStatus.NO_CONTENT)
+  public void deleteTaco(@PathVariable("id") Long id) {
+    tacoRepo.deleteById(id);
+  }
 
 }
